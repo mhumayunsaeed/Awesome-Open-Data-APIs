@@ -12,6 +12,7 @@ Perfect for developers, students, and hobbyists looking to build projects.
 ### 📈 Finance
 - [Polygon.io](https://polygon.io) – Free stock & crypto data API (✅ Free tier, 🔑 Requires API Key)  
 - [Frankfurter](https://www.frankfurter.app/) – Currency exchange rates, no auth required (✅ Free, 🚫 No Auth)
+- [Fonsora Data Catalog](https://fonsora.net/agents/) – Search economic indicators and inspect the source and terms of each open edition (✅ Free, 🚫 No Auth)
 
 ### 🌦️ Weather
 - [Open-Meteo](https://open-meteo.com/) – Global weather forecasts (✅ Free, 🚫 No Auth)  
